@@ -5,6 +5,21 @@ If developers want to leverage the TBON features (which do not include the monit
 * Key represents the name of the field that will store the value. It is a string with a maximum size of 64 bytes.
 * Value represents the value of the counter. It is an unsigned long value (8 bytes).
 
-An example of a code that uses this feature can be found in the file "test_daemon.cpp"
+An example of a code that uses this feature can be found in the file "test_daemon.cpp":
+
+> while(1) {
+>
+>    ps = new Packed_sample();
+>
+>    /* ... code that collects certain information ... */ 
+>
+>    ps->pack_sample_generic("field14;18446744073709551615;field2;543;field3;18446744073709551615;field4;1111;field5;123;optionalField;543;");
+>
+>    ps->packed_ptr++;
+>
+>    send_monitor_generic(*ps, tmrd);
+>
+>  }
+
 
 Note that this functionality only allows the user to send the data through the TBON to the server.
