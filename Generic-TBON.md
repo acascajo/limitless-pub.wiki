@@ -1,0 +1,10 @@
+If developers want to leverage the TBON features (which do not include the monitoring daemons and their functionalities), they can do it by including a set of instructions in their own code. The target information should be sent following these requirements:
+
+* Applications should send the data using sockets to LDAs with the following format: 
+  * Key;Value;Key;Value...
+* Key represents the name of the field that will store the value. It is a string with a maximum size of 64 bytes.
+* Value represents the value of the counter. It is an unsigned long value (8 bytes).
+
+An example of a code that uses this feature can be found in the file "test_daemon.cpp"
+
+Note that this functionality only allows the user to send the data through the TBON to the server.
