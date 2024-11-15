@@ -1,10 +1,17 @@
 ## Known dependencies
 
 * CMake 
-* ...
+* Hiredis: C interface to send data to Redis DB.
+* Curl: to send data to InfluxDB or ElasticSearch
+* Gcc to compile C++20
+* For GPU monitoring, CUDA is required. 
+
+In case a user does not have Redis or InfluxDB installed and running, the LDM component will display error messages regarding this, but it will continue executing. 
 
 
 ## Compilation
+
+The following steps assumes a typical installation of the dependencies in the system. For custom installations, please modify the CMakeLists.txt to adapt the build instructions to your requirements.
 
 1. Go to the root folder. 
 2. Create a folder "build" and go inside --> mkdir build && cd build
@@ -13,7 +20,7 @@
 
 Optional flags to build the project: 
 
-todo: ...
+todo: enable redis, enable influx, enable GPU, etc.
 
 
 ## Executables parameters 
