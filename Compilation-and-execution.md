@@ -11,7 +11,7 @@ In case a user does not have Redis or InfluxDB installed and running, the LDM co
 
 ## Compilation
 
-The following steps assumes a typical installation of the dependencies in the system. For custom installations, please modify the CMakeLists.txt to adapt the build instructions to your requirements.
+The following steps assume a typical installation of the dependencies in the system. For custom installations, please modify the CMakeLists.txt to adapt the build instructions to your requirements.
 
 1. Go to the root folder. 
 2. Create a folder "build" and go inside --> mkdir build && cd build
@@ -20,12 +20,12 @@ The following steps assumes a typical installation of the dependencies in the sy
 
 Optional flags to build the project: 
 
-todo: enable redis, enable influx, enable GPU, etc.
+todo: enable Redis, enable Influx, enable GPU, etc.
 
 
 ## Executables parameters 
 
-The monitoring tool uses configuration files to pass the arguments to the different components. They include tags to identify the arguments and make them understandable. There are two configuration files: init.dae and init.serv. The first one should be in the same directory as the LDM binary and the second one in the same directory as the LDA/LDS binary. 
+The monitoring tool uses configuration files to pass the arguments to the different components. They include tags to identify the arguments and make them understandable. There are two configuration files: "init.dae" and "init.serv". The first one should be in the same directory as the LDM binary and the second one in the same directory as the LDA/LDS binary. 
 
 todo: check if it checks the same file or another one. [They are automatically processed and re-processed every sampling interval (it allows reconfigurations in run time).]
 
