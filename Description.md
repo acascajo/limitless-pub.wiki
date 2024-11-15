@@ -8,9 +8,9 @@ Initially, LIMITLESS was designed following the Tree-Based Overlays Network (TBO
 Summarizing, LIMITLESS components are:
 * LIMITLESS Daemon Monitor (LDM): Collects and sends the performance counters in
 the nodes.
-*LIMITLESS Daemon Aggregator (LDA): Aggregates and retransmits the received
+* LIMITLESS Daemon Aggregator (LDA): Aggregates and retransmits the received
 performance counters from the LDMs.
-*LIMITLESS Daemon Server (LDS): Unpacks and processes the monitoring packets.
+* LIMITLESS Daemon Server (LDS): Unpacks and processes the monitoring packets.
 
 Due to this deployment structure, the monitor can scale and process the data as the user needs. There are two ways to deploy the monitoring tool:
 * Small/Medium cluster (up to 200 nodes): One LDS can manage 200 LDMs.
