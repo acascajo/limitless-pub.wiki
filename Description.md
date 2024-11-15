@@ -17,7 +17,9 @@ Due to this deployment structure, the monitor can scale and process the data as 
 * Large-scale clusters: In this case, each LDM should send the collected metrics to a certain LDA (the topology is designed by the user). The LDA aggregates the received metrics from the LDMs and retransmits the result to the LDS or another LDA (if more
 than one aggregation layer is required).
 
-** Update 2024: a new version of this tool has changed this behaviour. So that, please, consider the following changes: 
+## ** Update 2024: 
+
+A new version of this tool has changed this behaviour. So that, please, consider the following changes: 
 
 todo
 
