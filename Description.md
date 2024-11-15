@@ -1,0 +1,17 @@
+In this section, the main components and behaviours are described. 
+
+Initially, LIMITLESS was designed following the Tree-Based Overlays Network (TBON) architecture. It offers simplicity and scalability and allows the implementation of fault tolerance mechanisms. It consists of one LIMITLESS Daemon Monitor (LDM) per node, which periodically collects the performance metrics; a set of LIMITLESS DaeMon Aggregators (LDAs), that forwards the information from the LDMs to other aggregators or servers; and the LIMITLESS DaeMon Server (LDS) that gathers and stores the monitoring information in a log or a database (it supports connections to Redis, Influx and ElasticSearch). 
+
+Summarizing, LIMITLESS components are:
+* LIMITLESS Daemon Monitor (LDM): Collects and sends the performance counters in
+the nodes.
+*LIMITLESS Daemon Aggregator (LDA): Aggregates and retransmits the received
+performance counters from the LDMs.
+*LIMITLESS Daemon Server (LDS): Unpacks and processes the monitoring packets.
+
+Due to this deployment structure, the monitor can scale and process the data as the user needs. There are two ways to deploy the monitoring tool:
+* Small/Medium cluster (up to 200 nodes): One LDS can manage 200 LDMs.
+* Large-scale clusters: In this case, each LDM should send the collected metrics to a certain LDA (the topology is designed by the user). The LDA aggregates the received metrics from the LDMs and retransmits the result to the LDS or another LDA (if more
+than one aggregation layer is required).
+
+
