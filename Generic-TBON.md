@@ -32,5 +32,5 @@ In order to execute the TBON sender, only the information of destination is requ
 * -s : IP of destination
 * -p : port of destination
 
-
+> ./generic-sender -p \<port\> -s \<IP\>
 
