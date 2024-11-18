@@ -5,13 +5,19 @@
 * Curl: to send data to InfluxDB or ElasticSearch
 * Gcc to compile C++20
 * For GPU monitoring, CUDA is required. 
+* InfluxDB is supported and embedded in the monitoring daemons.
 
-In case a user does not have Redis or InfluxDB installed and running, the LDM component will display error messages regarding this, but it will continue executing. 
+### Databases
+
+* InfluxDB2
+* Redis
+
+If none of the databases are running in the system (or the configuration does not specify the correct URI) the monitoring daemons will show error messages. Still, they will not fail and will continue executing.
 
 
 ## Compilation
 
-The following steps assume a typical installation of the dependencies in the system. For custom installations, please modify the CMakeLists.txt to adapt the build instructions to your requirements.
+The following steps assume a typical installation of the dependencies in the system. Please modify the CMakeLists.txt for custom installations to adapt the build instructions to your requirements.
 
 1. Go to the root folder. 
 2. Create a folder "build" and go inside --> mkdir build && cd build
