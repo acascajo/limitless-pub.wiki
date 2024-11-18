@@ -148,7 +148,18 @@ In order to execute the daemon monitor, you need to edit the "init.dae" configur
 
 ### LDS/LDA
 
+To execute the server or the aggregators, just set the correct parameters: 
 
+Server: 
+
+> ./LDS -p <port listener>
+
+Aggregator:
+
+> ./LDS -p <port listener> -s <dest IP> -r <dest port listener> 
+
+
+Note that, for the aggregators, you should specify two different port numbers, one is for the current process (-p) and the other defines the port of destination (-r).
 
 
 
