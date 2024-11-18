@@ -122,6 +122,33 @@ Examples of these files can be found in the "conf" folder.
 > \# 2
 
 
+## Execution
+
+### LDM
+
+In order to execute the daemon monitor, you need to edit the "init.dae" configuration file with the desired parameters. Then, copy the file into the folder where you want to execute the monitor: 
+
+> /* copy the configuration file to the execution folder */
+> 
+> cp conf/init.dae <dest_path>
+>
+> /* edit the configuration file */
+>
+> vim <dest_path>/init.dae
+>
+> /* change the directory to the execution folder */
+>
+> cd <dest_path> 
+>
+> /* Execute */
+>
+> ./proc_sender
+ 
+
+
+### LDS/LDA
+
+
 
 
 
