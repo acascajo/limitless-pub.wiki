@@ -22,4 +22,4 @@ An example of a code that uses this feature can be found in the file "test_daemo
 >  }
 
 
-Note that this functionality only allows the user to send the data through the TBON to the server.
+Note that this functionality only allows the user to send the data through the TBON to the server. So that, at least one instance of LDS should be executed to gather the information. 
