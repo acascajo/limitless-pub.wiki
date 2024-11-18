@@ -23,3 +23,14 @@ An example of a code that uses this feature can be found in the file "test_daemo
 
 
 Note that this functionality only allows the user to send the data through the TBON to the server. So that, at least one instance of LDS should be executed to gather the information. 
+
+
+### Execution
+
+In order to execute the TBON sender, only the information of destination is required: 
+
+* -s : IP of destination
+* -p : port of destination
+
+
+
