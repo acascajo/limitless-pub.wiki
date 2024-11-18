@@ -37,7 +37,7 @@ todo: check if it checks the same file or another one. [They are automatically p
 
 Examples of these files can be found in the "conf" folder. 
 
-> # LDM Configuration file
+> \# LDM Configuration file
 > # sample period
 > 5000
 > # master port
