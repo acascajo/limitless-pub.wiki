@@ -31,9 +31,9 @@ Optional flags to build the project:
 > cmake -DENABLE_REDIS=ON ..
 >
 
-* If you want to use the Redis connector embedded, you should specify the -DENABLE_REDIS=ON during the CMake build process
+* If you want to use the InlfuxDB2 connector embedded, you should specify the -DENABLE_INFLUX=ON during the CMake build process
 >
-> cmake -DENABLE_REDIS=ON ..
+> cmake -DENABLE_INFLUX=ON ..
 >
 
 * If you want to use the GPU monitoring feature, CUDA is required, and you should specify the -DENABLE_GPU=ON during the CMake build process
