@@ -19,7 +19,7 @@ than one aggregation layer is required).
 
 ## ** Update 2024: 
 
-A new version of this tool has changed this behaviour. So that, please, consider the following changes: 
+A new version of this tool has changed this behaviour. Due to this, please, consider the following changes: 
 
 - TBON and LDS/LDAs are optional features. Based on the requirements imposed in the last collaborations, it is preferable to use fast and lightweight databases to centralize and explore the data. Due to this, the monitoring daemon has been redesigned to work independently and to send the information to the most used databases (Redis and InfluxDB2). 
 
