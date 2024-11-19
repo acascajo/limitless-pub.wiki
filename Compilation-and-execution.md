@@ -24,7 +24,7 @@ The following steps assume a typical installation of the dependencies in the sys
 3. Build the project --> cmake ..
 4. Make the targets --> make -j4
 
-Optional flags to build the project: 
+### Optional flags to build the project: 
 
 * If you want to use the Redis connector embedded, you should specify the -DENABLE_REDIS=ON during the CMake build process
 >
