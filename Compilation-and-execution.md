@@ -26,7 +26,22 @@ The following steps assume a typical installation of the dependencies in the sys
 
 Optional flags to build the project: 
 
-todo: enable Redis, enable Influx, enable GPU, etc.
+* If you want to use the Redis connector embedded, you should specify the -DENABLE_REDIS=ON during the CMake build process
+>
+> cmake -DENABLE_REDIS=ON ..
+>
+
+* If you want to use the Redis connector embedded, you should specify the -DENABLE_REDIS=ON during the CMake build process
+>
+> cmake -DENABLE_REDIS=ON ..
+>
+
+* If you want to use the GPU monitoring feature, CUDA is required, and you should specify the -DENABLE_GPU=ON during the CMake build process
+>
+> cmake -DENABLE_GPU=ON ..
+>
+
+
 
 
 ## Executables parameters 
