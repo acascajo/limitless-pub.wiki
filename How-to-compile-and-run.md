@@ -63,8 +63,6 @@ Please, check the "daemon_monitor.cpp" source file. Depending on the specified c
 
 The monitoring tool uses a configuration file to pass the parameters to the monitoring daemon: "init.dae". It should be in the same directory as the LDM binary. It includes tags to identify the parameters and make them understandable. 
 
-Also, it is possible to create a file "conf.dae" with the same parameters as "init.dae" to allow online reconfigurations. If you want to change something without stopping and restarting the monitor, you can edit the "conf.dae" and the application will reconfigure itself automatically. 
-
 
 An example of this file can be found in the "conf" folder. 
 
@@ -151,6 +149,10 @@ An example of this file can be found in the "conf" folder.
 >
 > 
 > \# 2
+
+### Online reconfiguration
+
+Also, it is possible to create a file "conf.dae" with the same parameters as "init.dae" to allow online reconfigurations. If you want to change something without stopping and restarting the monitor, you can edit the "conf.dae" and the application will reconfigure itself automatically. 
 
 
 ## Execution
