@@ -1,11 +1,12 @@
 ## Known dependencies
 
 * CMake 
+* Gcc to compile C++20
 * Hiredis: C interface to send data to Redis DB.
 * Curl: to send data to InfluxDB or ElasticSearch
-* Gcc to compile C++20
-* For GPU monitoring, CUDA is required. 
 * InfluxDB is supported and embedded in the monitoring daemons.
+* For GPU monitoring, CUDA is required. 
+* IBA Libverbs for Infiniband support. 
 
 ### Databases
 
@@ -40,6 +41,21 @@ The following steps assume a typical installation of the dependencies in the sys
 >
 > cmake -DENABLE_GPU=ON ..
 >
+
+* If you want to use the IBA monitoring support, Libverbs is required, and you should specify the -DENABLE_IBA=ON during the CMake build process
+>
+> cmake -DENABLE_IBA=ON ..
+>
+
+These steps will build four elements: 
+1. libgptbon.a: library with all the functionality. 
+2. proc-sender: the monitoring daemon.
+3. LDS: the main server or aggregator (LDS vs LDA, depending on the input parameters)
+4. generic-sender: an example of how to send generic data through the hierarchy. 
+
+Note that, if you want to enable a feature like Infiniband support, you will then need to include the correct header in your code (in this case "cliente_monitor_iba.hpp", otherwise "cliente_monitor.hpp"). 
+
+
 
 
 
