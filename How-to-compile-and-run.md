@@ -53,8 +53,7 @@ These steps will build four elements:
 3. LDS: the main server or aggregator (LDS vs LDA, depending on the input parameters)
 4. generic-sender: an example of how to send generic data through the hierarchy. 
 
-Note that, if you want to enable a feature like Infiniband support, you will then need to include the correct header in your code (in this case "cliente_monitor_iba.hpp", otherwise "cliente_monitor.hpp"). 
-
+Please, check the "daemon_monitor.cpp" source file. Depending on the specified configuration during the building process, some pieces of the code are required. For example, if you want to enable a feature like Infiniband support, you will need to include the correct header in your code (in this case "cliente_monitor_iba.hpp", otherwise "cliente_monitor.hpp"). Or if you want to use Redis, you should include "redisdb.hpp" header file.
 
 
 
