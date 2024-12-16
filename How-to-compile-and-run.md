@@ -47,6 +47,15 @@ The following steps assume a typical installation of the dependencies in the sys
 > cmake -DENABLE_IBA=ON ..
 >
 
+
+### Optional flags to refine data collection:
+
+* If you want to collect power and energy consumption (based on intel rapl) please compile with:
+>
+> cmake -DENABLE_POWERCOLLECTOR=ON ..
+>
+
+
 These steps will build four elements: 
 1. libgptbon.a: library with all the functionality. 
 2. proc-sender: the monitoring daemon.
