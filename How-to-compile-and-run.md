@@ -55,6 +55,16 @@ The following steps assume a typical installation of the dependencies in the sys
 > cmake -DENABLE_POWERCOLLECTOR=ON ..
 >
 
+* If you want to collect I/O metrics (percentage of bandwidth used and percentage of writes from the total) please compile with:
+>
+> cmake -DENABLE_IOCOLLECTOR=ON ..
+>
+
+* If you want to collect network usage metrics (interface speed and bandwidth) please compile with:
+>
+> cmake -DENABLE_NETWORKCOLLECTOR=ON ..
+>
+
 
 These steps will build four elements: 
 1. libgptbon.a: library with all the functionality. 
