@@ -195,6 +195,22 @@ In order to execute the daemon monitor, you need to edit the "init.dae" configur
 > /* Execute */
 >
 > ./proc_sender
+>
+
+The output of this component can be seen in the terminal. It includes the configuration and one line per monitoring sample with the collected values. As running the TBON is not mandatory, the user can store this information in a file by redirecting the output to a log file. This log can be post-processed easily because every value is separated by a space. 
+>
+> ./proc_sender > log_node.txt
+>
+> cat log_node.txt
+>
+> ...
+>
+> IP_Addr Mem(GB) MemUsage(%) NCPU Ncores CPUBusy(%) 
+>
+> 127.0.1.1 128 8.12 18 36 86.7
+>
+> ...
+>
  
 
 
