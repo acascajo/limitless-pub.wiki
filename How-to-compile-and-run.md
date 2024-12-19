@@ -231,3 +231,9 @@ Note that, for the aggregators, you should specify two different port numbers, o
 
 
 
+### Deployment without LDS/LDA
+
+As LIMITLESS stores the collected metrics in Redis and Influx, in some cases, the TBON is not required because these components effectively manage the data. These components are considered good processes for those who want to do in-transit and in-situ processing (more than storing information). 
+
+
+
